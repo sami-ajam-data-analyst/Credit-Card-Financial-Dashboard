@@ -32,13 +32,6 @@ The dashboard transforms raw transaction data into meaningful business insights 
 - Card Category Analysis
 - Spending Pattern Analysis
 
-### 2. Credit Card Customer Report
-- Customer Demographics
-- Customer Spending Behaviour
-- Income Group Analysis
-- Age Group Analysis
-- Customer Segmentation
-
 ## 📈 Key Performance Indicators (KPIs)
 
 - Total Revenue
